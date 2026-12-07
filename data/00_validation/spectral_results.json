@@ -1,0 +1,2014 @@
+[
+    {
+        "instance_id": 0,
+        "n": 2,
+        "rho": 17.08963811113516,
+        "radius_M": 0.9960659130468517,
+        "radius_T": 0.996065913046852,
+        "absolute_discrepancy": 3.3306690738754696e-16,
+        "relative_discrepancy": 3.3438239681220823e-16,
+        "eigenvalues_M_real": [
+            0.9960659130468517,
+            0.2489346974951087,
+            1.2025472982291962e-18,
+            8.526076611078233e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.2489346974951086,
+            0.996065913046852
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 1,
+        "n": 5,
+        "rho": 4.466059851064518,
+        "radius_M": 0.9430731904149816,
+        "radius_T": 0.943073190414982,
+        "absolute_discrepancy": 4.440892098500626e-16,
+        "relative_discrepancy": 4.708958057164676e-16,
+        "eigenvalues_M_real": [
+            0.9430731904149816,
+            0.6706344545063467,
+            0.4586752679572072,
+            0.5335423271979729,
+            0.5629706725212785,
+            3.132336568273771e-17,
+            3.132336568273771e-17,
+            1.2107288951896594e-17,
+            -7.526668658876338e-18,
+            -7.526668658876338e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.493049944043142e-17,
+            -3.493049944043142e-17,
+            0.0,
+            4.885675597808153e-18,
+            -4.885675597808153e-18
+        ],
+        "eigenvalues_T_real": [
+            0.943073190414982,
+            0.6706344545063466,
+            0.4586752679572067,
+            0.5335423271979726,
+            0.5629706725212783
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 2,
+        "n": 5,
+        "rho": 0.012632815435683965,
+        "radius_M": 0.9960582964525921,
+        "radius_T": 0.996058296452593,
+        "absolute_discrepancy": 8.881784197001252e-16,
+        "relative_discrepancy": 8.91693209989138e-16,
+        "eigenvalues_M_real": [
+            0.4733115537237743,
+            0.9253338473350752,
+            0.9528445642305967,
+            0.9960582964525921,
+            0.9848536097470524,
+            3.6348654396420535e-17,
+            3.6348654396420535e-17,
+            1.3735956865067204e-18,
+            -8.740485613563298e-18,
+            -1.2057987614636648e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.1068921864897834e-17,
+            -1.1068921864897834e-17,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.4733115537237744,
+            0.9253338473350744,
+            0.9528445642305959,
+            0.984853609747052,
+            0.996058296452593
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 3,
+        "n": 1,
+        "rho": 0.011428430802900999,
+        "radius_M": 0.9280590008080959,
+        "radius_T": 0.928059000808096,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.1962849599631526e-16,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9280590008080959
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.928059000808096
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 4,
+        "n": 3,
+        "rho": 0.015815264299671155,
+        "radius_M": 0.9750031835372829,
+        "radius_T": 0.9750031835372823,
+        "absolute_discrepancy": 5.551115123125783e-16,
+        "relative_discrepancy": 5.69343281832835e-16,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9750031835372829,
+            0.7634807603447991,
+            0.5993052893332239,
+            1.4082615281840153e-17,
+            -3.3996615910167267e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9750031835372823,
+            0.5993052893332235,
+            0.7634807603447995
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 5,
+        "n": 5,
+        "rho": 13.560571180822487,
+        "radius_M": 0.8834509094729521,
+        "radius_T": 0.8834509094729515,
+        "absolute_discrepancy": 6.661338147750939e-16,
+        "relative_discrepancy": 7.540133895753139e-16,
+        "eigenvalues_M_real": [
+            0.8834509094729521,
+            0.7238916917202881,
+            0.4525595568503952,
+            0.4525595568503952,
+            0.23376581891201045,
+            -6.4708697761679e-17,
+            -9.079386135635165e-18,
+            -9.079386135635165e-18,
+            5.923717582017448e-18,
+            1.8125351209816446e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.171717062993056,
+            -0.171717062993056,
+            0.0,
+            0.0,
+            5.5260809133662716e-17,
+            -5.5260809133662716e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.23376581891201056,
+            0.4525595568503953,
+            0.4525595568503953,
+            0.8834509094729515,
+            0.723891691720288
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.17171706299305609,
+            -0.17171706299305609,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 6,
+        "n": 5,
+        "rho": 0.28056235248957967,
+        "radius_M": 0.8537119552707524,
+        "radius_T": 0.8537119552707543,
+        "absolute_discrepancy": 1.887379141862766e-15,
+        "relative_discrepancy": 2.210791509021547e-15,
+        "eigenvalues_M_real": [
+            0.8537119552707524,
+            0.6428371284062784,
+            0.6428371284062784,
+            0.33053743026887805,
+            0.1298941382784889,
+            1.2438329003488825e-16,
+            -1.0258787387808505e-16,
+            -1.0258787387808505e-16,
+            4.049035085080503e-17,
+            -1.0949032611026215e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.127228555065773,
+            -0.127228555065773,
+            0.0,
+            0.0,
+            0.0,
+            3.1284040772100107e-17,
+            -3.1284040772100107e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.8537119552707543,
+            0.642837128406279,
+            0.642837128406279,
+            0.3305374302688776,
+            0.12989413827848884
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.12722855506577307,
+            -0.12722855506577307,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 7,
+        "n": 4,
+        "rho": 5.8847857653860505,
+        "radius_M": 0.9476799105837546,
+        "radius_T": 0.9476799105837532,
+        "absolute_discrepancy": 1.3322676295501878e-15,
+        "relative_discrepancy": 1.405820271878018e-15,
+        "eigenvalues_M_real": [
+            -1.2599797497121964e-16,
+            0.5677163683234405,
+            0.5677163683234405,
+            0.9476799105837546,
+            0.9004259595998992,
+            -7.50915478628252e-18,
+            -7.50915478628252e-18,
+            2.176182545816137e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.2185235133004461,
+            -0.2185235133004461,
+            0.0,
+            0.0,
+            1.3160925675544625e-17,
+            -1.3160925675544625e-17,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.5677163683234396,
+            0.5677163683234396,
+            0.9476799105837532,
+            0.900425959599899
+        ],
+        "eigenvalues_T_imag": [
+            0.21852351330044592,
+            -0.21852351330044592,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 8,
+        "n": 3,
+        "rho": 3.2118204563674837,
+        "radius_M": 0.7089101081344119,
+        "radius_T": 0.7089101081344118,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.5660984543538974e-16,
+        "eigenvalues_M_real": [
+            8.949816708728248e-18,
+            0.6863195612994522,
+            0.6863195612994522,
+            0.5084718403134896,
+            5.917963739004259e-17,
+            4.932216087202777e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.17753591521962891,
+            -0.17753591521962891,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.5084718403134892,
+            0.6863195612994519,
+            0.6863195612994519
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.17753591521962922,
+            -0.17753591521962922
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 9,
+        "n": 5,
+        "rho": 0.24108555627204672,
+        "radius_M": 0.9838107230104274,
+        "radius_T": 0.9838107230104273,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.1284925023259676e-16,
+        "eigenvalues_M_real": [
+            0.08150645548291591,
+            0.5542532852394344,
+            0.5542532852394344,
+            0.9630010949240374,
+            0.9838107230104274,
+            -6.001187601042007e-16,
+            -1.7331860634616895e-16,
+            -4.424529599067434e-17,
+            7.013342334079786e-17,
+            1.723425437287258e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.263226921513332,
+            -0.263226921513332,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.08150645548291523,
+            0.5542532852394342,
+            0.5542532852394342,
+            0.9630010949240368,
+            0.9838107230104273
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.26322692151333227,
+            -0.26322692151333227,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 10,
+        "n": 3,
+        "rho": 40.693697846321705,
+        "radius_M": 0.9847975776203389,
+        "radius_T": 0.9847975776203384,
+        "absolute_discrepancy": 5.551115123125783e-16,
+        "relative_discrepancy": 5.636808263216364e-16,
+        "eigenvalues_M_real": [
+            1.1102230246251565e-16,
+            0.8374986477793951,
+            0.9847975776203389,
+            0.9642914841745293,
+            2.013002792521433e-17,
+            2.013002792521433e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7.286777289386547e-18,
+            -7.286777289386547e-18
+        ],
+        "eigenvalues_T_real": [
+            0.8374986477793951,
+            0.9847975776203384,
+            0.964291484174529
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 11,
+        "n": 2,
+        "rho": 48.40146608849414,
+        "radius_M": 0.9443317542519051,
+        "radius_T": 0.9443317542519049,
+        "absolute_discrepancy": 2.220446049250313e-16,
+        "relative_discrepancy": 2.351341082466659e-16,
+        "eigenvalues_M_real": [
+            0.9443317542519051,
+            0.5651137816819392,
+            1.0615735002783449e-16,
+            2.0887334419420577e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.5651137816819387,
+            0.9443317542519049
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 12,
+        "n": 2,
+        "rho": 0.46048105399450345,
+        "radius_M": 0.7329282196124168,
+        "radius_T": 0.7329282196124167,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.5147772932146873e-16,
+        "eigenvalues_M_real": [
+            0.7329282196124168,
+            0.18975506380614665,
+            -1.451249495786476e-17,
+            1.2668535835110142e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.7329282196124167,
+            0.18975506380614687
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 13,
+        "n": 5,
+        "rho": 0.07488025273737763,
+        "radius_M": 0.9955235335061074,
+        "radius_T": 0.9955235335061074,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.4381241845184408,
+            0.8505675330959692,
+            0.9849982258140338,
+            0.9919388638241042,
+            0.9955235335061074,
+            -5.065387030843662e-17,
+            -3.8280750648261274e-17,
+            4.0763323105168876e-17,
+            6.50865090045747e-18,
+            1.0577370051479193e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.4381241845184409,
+            0.8505675330959694,
+            0.9849982258140318,
+            0.9919388638241055,
+            0.9955235335061074
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 14,
+        "n": 3,
+        "rho": 3.412908640867037,
+        "radius_M": 0.9045941683634184,
+        "radius_T": 0.904594168363418,
+        "absolute_discrepancy": 4.440892098500626e-16,
+        "relative_discrepancy": 4.909264567264501e-16,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9045941683634184,
+            0.6108089613746341,
+            0.7496591411549522,
+            -8.12150788085298e-18,
+            2.0683820662444848e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.6108089613746344,
+            0.904594168363418,
+            0.7496591411549517
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 15,
+        "n": 1,
+        "rho": 0.01754597630056256,
+        "radius_M": 0.48193659344717793,
+        "radius_T": 0.48193659344717793,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.0,
+            0.48193659344717793
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.48193659344717793
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 16,
+        "n": 5,
+        "rho": 0.07051570298741743,
+        "radius_M": 0.9173600009218539,
+        "radius_T": 0.9173600009218529,
+        "absolute_discrepancy": 9.992007221626409e-16,
+        "relative_discrepancy": 1.0892133090155953e-15,
+        "eigenvalues_M_real": [
+            0.9173600009218539,
+            0.8023343325036124,
+            0.4802600614306661,
+            0.40872221146317306,
+            0.30532250995338867,
+            5.2465484494643925e-17,
+            4.046296931932505e-18,
+            4.046296931932505e-18,
+            -2.7925205452887245e-17,
+            -2.7925205452887245e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.098410005364049e-17,
+            -4.098410005364049e-17,
+            1.5454266526157865e-17,
+            -1.5454266526157865e-17
+        ],
+        "eigenvalues_T_real": [
+            0.9173600009218529,
+            0.8023343325036123,
+            0.30532250995338855,
+            0.4087222114631727,
+            0.48026006143066624
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 17,
+        "n": 2,
+        "rho": 0.22623992806265583,
+        "radius_M": 0.8273163607984728,
+        "radius_T": 0.8273163607984726,
+        "absolute_discrepancy": 2.220446049250313e-16,
+        "relative_discrepancy": 2.6839141040402986e-16,
+        "eigenvalues_M_real": [
+            0.8273163607984728,
+            0.3476846660870961,
+            7.044382566103796e-17,
+            -1.3925367584406337e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.3476846660870958,
+            0.8273163607984726
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 18,
+        "n": 5,
+        "rho": 2.6596149661045763,
+        "radius_M": 0.788119240906588,
+        "radius_T": 0.788119240906588,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.788119240906588,
+            0.6595975832757168,
+            0.29267850668467066,
+            0.3299138166569913,
+            0.06423605082127902,
+            1.5719305894955217e-16,
+            1.5719305894955217e-16,
+            -7.44930057951064e-17,
+            1.6479454983687316e-17,
+            3.8294338042480605e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.5371701317778742e-16,
+            -1.5371701317778742e-16,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.06423605082127914,
+            0.2926785066846705,
+            0.32991381665699127,
+            0.659597583275716,
+            0.788119240906588
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 19,
+        "n": 5,
+        "rho": 0.7417925051346677,
+        "radius_M": 0.7617835616560211,
+        "radius_T": 0.7617835616560205,
+        "absolute_discrepancy": 6.661338147750939e-16,
+        "relative_discrepancy": 8.744397336784268e-16,
+        "eigenvalues_M_real": [
+            0.7617835616560211,
+            0.417662308743652,
+            0.417662308743652,
+            0.503125444107187,
+            0.503125444107187,
+            1.3693359220187342e-16,
+            -4.1478609756739716e-17,
+            -4.1478609756739716e-17,
+            3.7359416265583274e-17,
+            -8.389040924239249e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.24979023869140735,
+            -0.24979023869140735,
+            0.054835160878179766,
+            -0.054835160878179766,
+            0.0,
+            5.100871923020544e-17,
+            -5.100871923020544e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.4176623087436516,
+            0.4176623087436516,
+            0.7617835616560205,
+            0.5031254441071872,
+            0.5031254441071872
+        ],
+        "eigenvalues_T_imag": [
+            0.2497902386914074,
+            -0.2497902386914074,
+            0.0,
+            0.054835160878180154,
+            -0.054835160878180154
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 20,
+        "n": 3,
+        "rho": 11.11678368998834,
+        "radius_M": 0.9968613726063227,
+        "radius_T": 0.9968613726063227,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            -2.220446049250313e-16,
+            0.6441134873146158,
+            0.992163373093031,
+            0.9968613726063227,
+            3.7334614935074326e-18,
+            1.4097032030791473e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.6441134873146159,
+            0.9921633730930318,
+            0.9968613726063227
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 21,
+        "n": 1,
+        "rho": 13.653252437772524,
+        "radius_M": 0.8001409380874718,
+        "radius_T": 0.8001409380874717,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.3875343352370587e-16,
+        "eigenvalues_M_real": [
+            0.8001409380874718,
+            1.2696786193009207e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.8001409380874717
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 22,
+        "n": 1,
+        "rho": 0.8827775762881485,
+        "radius_M": 0.7972145119387127,
+        "radius_T": 0.7972145119387127,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.7972145119387127,
+            2.1497983328311375e-19
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.7972145119387127
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 23,
+        "n": 2,
+        "rho": 0.04254149226893296,
+        "radius_M": 0.9873304450669227,
+        "radius_T": 0.9873304450669225,
+        "absolute_discrepancy": 2.220446049250313e-16,
+        "relative_discrepancy": 2.248939106805127e-16,
+        "eigenvalues_M_real": [
+            0.8899252969411469,
+            0.9873304450669227,
+            -5.958622588855006e-18,
+            3.6199316035509626e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9873304450669225,
+            0.8899252969411471
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 24,
+        "n": 4,
+        "rho": 1.6140082334817887,
+        "radius_M": 0.5375886408751238,
+        "radius_T": 0.5375886408751248,
+        "absolute_discrepancy": 9.992007221626409e-16,
+        "relative_discrepancy": 1.8586715681642217e-15,
+        "eigenvalues_M_real": [
+            0.5375886408751238,
+            0.4406201175708796,
+            0.2566650686891141,
+            0.09137132377358508,
+            -1.5729109095849685e-16,
+            6.4328938038764e-17,
+            -3.804812191994984e-18,
+            -3.804812191994984e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0572040978389228e-17,
+            -2.0572040978389228e-17
+        ],
+        "eigenvalues_T_real": [
+            0.09137132377358503,
+            0.5375886408751248,
+            0.44062011757087927,
+            0.2566650686891138
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 25,
+        "n": 1,
+        "rho": 0.044957425918039924,
+        "radius_M": 0.9916886382346239,
+        "radius_T": 0.9916886382346239,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            1.1102230246251565e-16,
+            0.9916886382346239
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9916886382346239
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 26,
+        "n": 3,
+        "rho": 0.24324124805760378,
+        "radius_M": 0.9808806226733757,
+        "radius_T": 0.980880622673376,
+        "absolute_discrepancy": 2.220446049250313e-16,
+        "relative_discrepancy": 2.263727101875577e-16,
+        "eigenvalues_M_real": [
+            0.0,
+            0.15710320660010735,
+            0.9808806226733757,
+            0.78169132398463,
+            4.3963060298462375e-17,
+            1.1830116526549738e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.15710320660010746,
+            0.7816913239846301,
+            0.980880622673376
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 27,
+        "n": 4,
+        "rho": 0.011675459938792735,
+        "radius_M": 0.9913080510033625,
+        "radius_T": 0.9913080510033622,
+        "absolute_discrepancy": 3.3306690738754696e-16,
+        "relative_discrepancy": 3.3598729179131557e-16,
+        "eigenvalues_M_real": [
+            0.5195725433104497,
+            0.6674238442699011,
+            0.967132343852342,
+            0.9913080510033625,
+            -1.5186267365149874e-17,
+            -1.5186267365149874e-17,
+            -8.403563902462062e-18,
+            4.17649817330321e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.476803529640533e-17,
+            -5.476803529640533e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.519572543310449,
+            0.6674238442699012,
+            0.9671323438523417,
+            0.9913080510033622
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 28,
+        "n": 1,
+        "rho": 0.028642747180785574,
+        "radius_M": 0.41697094664574746,
+        "radius_T": 0.41697094664574746,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.0,
+            0.41697094664574746
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.41697094664574746
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 29,
+        "n": 1,
+        "rho": 3.130714491769443,
+        "radius_M": 0.6824147966701071,
+        "radius_T": 0.6824147966701071,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.0,
+            0.6824147966701071
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.6824147966701071
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 30,
+        "n": 2,
+        "rho": 0.38496596368210095,
+        "radius_M": 0.9427397307366512,
+        "radius_T": 0.9427397307366506,
+        "absolute_discrepancy": 5.551115123125783e-16,
+        "relative_discrepancy": 5.888279598429758e-16,
+        "eigenvalues_M_real": [
+            0.9427397307366512,
+            0.30827694369168473,
+            -2.4545824605206044e-18,
+            -2.4545824605206044e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            5.547467433931578e-18,
+            -5.547467433931578e-18
+        ],
+        "eigenvalues_T_real": [
+            0.3082769436916847,
+            0.9427397307366506
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 31,
+        "n": 5,
+        "rho": 4.483337899614285,
+        "radius_M": 0.9646830157124425,
+        "radius_T": 0.9646830157124435,
+        "absolute_discrepancy": 9.992007221626409e-16,
+        "relative_discrepancy": 1.0357813975036195e-15,
+        "eigenvalues_M_real": [
+            0.3822631587153334,
+            0.3822631587153334,
+            0.8080652313941585,
+            0.9646830157124425,
+            0.9293804346594845,
+            8.435677077761044e-17,
+            -4.132950178915339e-17,
+            -4.132950178915339e-17,
+            -2.2203186482273476e-18,
+            5.8297261993243356e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.29668325434025805,
+            -0.29668325434025805,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.501863124508811e-17,
+            -4.501863124508811e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.3822631587153338,
+            0.3822631587153338,
+            0.8080652313941598,
+            0.9293804346594852,
+            0.9646830157124435
+        ],
+        "eigenvalues_T_imag": [
+            0.296683254340258,
+            -0.296683254340258,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 32,
+        "n": 2,
+        "rho": 2.453773002467587,
+        "radius_M": 0.714535860407503,
+        "radius_T": 0.714535860407503,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.5279035340363532,
+            0.714535860407503,
+            -2.171619400528138e-17,
+            3.79401671012261e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.5279035340363532,
+            0.714535860407503
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 33,
+        "n": 5,
+        "rho": 2.2877593830294156,
+        "radius_M": 0.7028057382902829,
+        "radius_T": 0.7028057382902823,
+        "absolute_discrepancy": 6.661338147750939e-16,
+        "relative_discrepancy": 9.478206828470122e-16,
+        "eigenvalues_M_real": [
+            0.6030531802056339,
+            0.6030531802056339,
+            0.551373642227692,
+            0.7028057382902829,
+            0.05232606490867429,
+            9.203570614380897e-17,
+            9.203570614380897e-17,
+            2.2024769641934537e-17,
+            2.2024769641934537e-17,
+            -3.3228068035497175e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.21816624954617272,
+            -0.21816624954617272,
+            0.0,
+            0.0,
+            0.0,
+            9.72358839844322e-17,
+            -9.72358839844322e-17,
+            2.6900821097045645e-17,
+            -2.6900821097045645e-17,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.05232606490867472,
+            0.6030531802056345,
+            0.6030531802056345,
+            0.5513736422276934,
+            0.7028057382902823
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.21816624954617256,
+            -0.21816624954617256,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 34,
+        "n": 4,
+        "rho": 0.023776817883785422,
+        "radius_M": 0.9933700640783654,
+        "radius_T": 0.9933700640783649,
+        "absolute_discrepancy": 4.440892098500626e-16,
+        "relative_discrepancy": 4.470531435453337e-16,
+        "eigenvalues_M_real": [
+            0.7954607938003058,
+            0.9933700640783654,
+            0.9828566825135068,
+            0.9879498220984986,
+            3.980245744004506e-18,
+            -2.2748307681743793e-17,
+            7.653051395516977e-17,
+            1.4234146042753905e-18
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.7954607938003059,
+            0.9828566825135059,
+            0.9879498220984977,
+            0.9933700640783649
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 35,
+        "n": 4,
+        "rho": 0.5497461777631618,
+        "radius_M": 0.9167441144076364,
+        "radius_T": 0.9167441144076384,
+        "absolute_discrepancy": 1.9984014443252818e-15,
+        "relative_discrepancy": 2.1798901273738367e-15,
+        "eigenvalues_M_real": [
+            0.9167441144076364,
+            0.3791810878276123,
+            0.3791810878276123,
+            0.17987315387510297,
+            -6.875779314368731e-17,
+            -6.875779314368731e-17,
+            4.9301074189341116e-17,
+            -1.1216244468464367e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.11186011880127193,
+            -0.11186011880127193,
+            0.0,
+            9.45850825655721e-17,
+            -9.45850825655721e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9167441144076384,
+            0.17987315387510283,
+            0.3791810878276122,
+            0.3791810878276122
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.11186011880127225,
+            -0.11186011880127225
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 36,
+        "n": 1,
+        "rho": 0.07435900501777515,
+        "radius_M": 0.9213336480234305,
+        "radius_T": 0.9213336480234305,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9213336480234305
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9213336480234305
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 37,
+        "n": 1,
+        "rho": 1.9872814433673005,
+        "radius_M": 0.1068986000658966,
+        "radius_T": 0.10689860006589663,
+        "absolute_discrepancy": 2.7755575615628914e-17,
+        "relative_discrepancy": 2.5964395790514796e-16,
+        "eigenvalues_M_real": [
+            0.1068986000658966,
+            1.3835207791113423e-19
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.10689860006589663
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 38,
+        "n": 1,
+        "rho": 0.8286262418707879,
+        "radius_M": 0.9110453033730589,
+        "radius_T": 0.9110453033730588,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.218625484939839e-16,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9110453033730589
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9110453033730588
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 39,
+        "n": 5,
+        "rho": 0.010581461898001366,
+        "radius_M": 0.9980548447553651,
+        "radius_T": 0.9980548447553652,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.1123867896230542e-16,
+        "eigenvalues_M_real": [
+            0.8931230613189589,
+            0.9980548447553651,
+            0.9836240173009009,
+            0.9707836089935051,
+            0.9627686568896578,
+            -3.782439438255157e-17,
+            -3.782439438255157e-17,
+            -5.450177758893473e-18,
+            1.1267184613064746e-18,
+            1.8727525068463133e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.997892102055152e-17,
+            -4.997892102055152e-17,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.8931230613189601,
+            0.9980548447553652,
+            0.9836240173009011,
+            0.9707836089935038,
+            0.9627686568896572
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 40,
+        "n": 1,
+        "rho": 0.010102158023539604,
+        "radius_M": 0.9933772482361467,
+        "radius_T": 0.9933772482361467,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.0,
+            0.9933772482361467
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9933772482361467
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 41,
+        "n": 4,
+        "rho": 10.988582890403363,
+        "radius_M": 0.9584475590486802,
+        "radius_T": 0.9584475590486785,
+        "absolute_discrepancy": 1.6653345369377348e-15,
+        "relative_discrepancy": 1.737533286214102e-15,
+        "eigenvalues_M_real": [
+            0.9584475590486802,
+            0.6872871705141407,
+            0.39888290764106726,
+            0.39888290764106726,
+            1.1883132314535137e-17,
+            1.1883132314535137e-17,
+            7.860565139530732e-18,
+            -3.20492619070355e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.09783511959720899,
+            -0.09783511959720899,
+            7.932829728764749e-17,
+            -7.932829728764749e-17,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9584475590486785,
+            0.3988829076410674,
+            0.3988829076410674,
+            0.6872871705141408
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.09783511959720895,
+            -0.09783511959720895,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 42,
+        "n": 5,
+        "rho": 1.2961954486198775,
+        "radius_M": 0.8885664674902174,
+        "radius_T": 0.8885664674902167,
+        "absolute_discrepancy": 6.661338147750939e-16,
+        "relative_discrepancy": 7.496724658725974e-16,
+        "eigenvalues_M_real": [
+            0.8885664674902174,
+            0.7726031809216851,
+            0.22784962203602876,
+            0.22784962203602876,
+            0.169557080788264,
+            1.5264523684100559e-16,
+            -8.105477092487799e-17,
+            -8.105477092487799e-17,
+            1.4017370689521328e-17,
+            1.4017370689521328e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.26244411260386713,
+            -0.26244411260386713,
+            0.0,
+            0.0,
+            1.9496741771094123e-17,
+            -1.9496741771094123e-17,
+            1.9962698170744768e-17,
+            -1.9962698170744768e-17
+        ],
+        "eigenvalues_T_real": [
+            0.22784962203602904,
+            0.22784962203602904,
+            0.169557080788264,
+            0.8885664674902167,
+            0.7726031809216851
+        ],
+        "eigenvalues_T_imag": [
+            0.2624441126038674,
+            -0.2624441126038674,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 43,
+        "n": 5,
+        "rho": 4.032191228826366,
+        "radius_M": 0.8820528517384488,
+        "radius_T": 0.882052851738448,
+        "absolute_discrepancy": 7.771561172376096e-16,
+        "relative_discrepancy": 8.810765882179324e-16,
+        "eigenvalues_M_real": [
+            -2.498001805406602e-16,
+            0.16731974387968598,
+            0.8820528517384488,
+            0.7621767048797355,
+            0.5245360185460922,
+            0.500516471789952,
+            -1.6610705865656548e-16,
+            3.428879311525696e-17,
+            -4.128362067371514e-17,
+            -1.4752313049670864e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.16731974387968584,
+            0.882052851738448,
+            0.7621767048797358,
+            0.5245360185460927,
+            0.5005164717899523
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 44,
+        "n": 2,
+        "rho": 0.1940477028253884,
+        "radius_M": 0.9772863885289415,
+        "radius_T": 0.9772863885289416,
+        "absolute_discrepancy": 1.1102230246251565e-16,
+        "relative_discrepancy": 1.1360262842669052e-16,
+        "eigenvalues_M_real": [
+            0.7292465960216797,
+            0.9772863885289415,
+            7.50038697024971e-18,
+            -2.5012097190719674e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9772863885289416,
+            0.7292465960216798
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 45,
+        "n": 5,
+        "rho": 0.045527549802881075,
+        "radius_M": 0.9882402778756147,
+        "radius_T": 0.9882402778756137,
+        "absolute_discrepancy": 9.992007221626409e-16,
+        "relative_discrepancy": 1.0110908698343975e-15,
+        "eigenvalues_M_real": [
+            0.5102461086786745,
+            0.5907590622381865,
+            0.916334541548281,
+            0.9550599158681451,
+            0.9882402778756147,
+            3.372435630302899e-17,
+            3.372435630302899e-17,
+            -1.7546113542532346e-17,
+            -1.9136322390368584e-17,
+            -1.9136322390368584e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.6566572948425462e-17,
+            -1.6566572948425462e-17,
+            0.0,
+            5.5298952014263795e-18,
+            -5.5298952014263795e-18
+        ],
+        "eigenvalues_T_real": [
+            0.5102461086786744,
+            0.5907590622381867,
+            0.9163345415482803,
+            0.9882402778756137,
+            0.9550599158681453
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 46,
+        "n": 1,
+        "rho": 2.684995381737598,
+        "radius_M": 0.362667800696275,
+        "radius_T": 0.362667800696275,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.362667800696275,
+            1.1645996153806704e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.362667800696275
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 47,
+        "n": 2,
+        "rho": 0.2850825917731049,
+        "radius_M": 0.5297384963836824,
+        "radius_T": 0.5297384963836824,
+        "absolute_discrepancy": 0.0,
+        "relative_discrepancy": 0.0,
+        "eigenvalues_M_real": [
+            0.5297384963836824,
+            0.38464812070685084,
+            6.429154448691412e-17,
+            -3.594807710879919e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.5297384963836824,
+            0.38464812070685106
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 48,
+        "n": 1,
+        "rho": 1.2814623953331212,
+        "radius_M": 0.275374596504286,
+        "radius_T": 0.2753745965042859,
+        "absolute_discrepancy": 5.551115123125783e-17,
+        "relative_discrepancy": 2.0158414006207668e-16,
+        "eigenvalues_M_real": [
+            -2.7755575615628914e-17,
+            0.275374596504286
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.2753745965042859
+        ],
+        "eigenvalues_T_imag": [
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    },
+    {
+        "instance_id": 49,
+        "n": 4,
+        "rho": 5.5649065008962735,
+        "radius_M": 0.9044106322516718,
+        "radius_T": 0.9044106322516734,
+        "absolute_discrepancy": 1.5543122344752192e-15,
+        "relative_discrepancy": 1.7185912892305488e-15,
+        "eigenvalues_M_real": [
+            0.9044106322516718,
+            -1.224077073592484e-16,
+            0.6116738024929863,
+            0.27126516372946435,
+            0.27126516372946435,
+            -7.85100728222926e-18,
+            9.393848476403351e-18,
+            -1.0105567437742419e-17
+        ],
+        "eigenvalues_M_imag": [
+            0.0,
+            0.0,
+            0.0,
+            0.050284469302059105,
+            -0.050284469302059105,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "eigenvalues_T_real": [
+            0.9044106322516734,
+            0.271265163729464,
+            0.271265163729464,
+            0.6116738024929871
+        ],
+        "eigenvalues_T_imag": [
+            0.0,
+            0.05028446930205881,
+            -0.05028446930205881,
+            0.0
+        ],
+        "dimensions_passed": true,
+        "spectral_equivalence_passed": true,
+        "finite_passed": true,
+        "strict_convergence_passed": true,
+        "passed": true
+    }
+]
