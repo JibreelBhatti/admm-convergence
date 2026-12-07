@@ -1,6 +1,12 @@
+"""
+Tests for scaled ADMM updates, convergence, and exact error dynamics.
+"""
+
 import numpy as np
+import pytest
 
 from src.admm import admm_quadratic
+from src.spectral import full_operator
 
 # Setup test values
 Q = np.diag([4.0, 9.0])
@@ -74,11 +80,13 @@ def test_admm_theoretical_convergence():
         "Z did not converge to the exact optimizer"
 
     # Compute empirical convergence factors
-    error_ratios = solution_errors[1:] / solution_errors[:-1]
+    window = np.asarray(solution_errors)[19:30]
 
     # Use iterations 20 through 30 to avoid the initial
     # transient and extremely small numerical errors
-    asymptotic_ratios = error_ratios[19:29]
+    assert window.size == 11
+    assert np.all(window[:-1] > 0)
+    asymptotic_ratios = window[1:] / window[:-1]
 
     assert len(asymptotic_ratios) == 10, \
         "Insufficient iterations to estimate convergence rate"
@@ -252,3 +260,95 @@ def test_admm_noncommuting_hessians_convergence():
 
     assert n_iter < max_iter, \
         "ADMM did not terminate before the iteration limit"
+
+
+# Tolerances for comparisons with independently computed error dynamics.
+ATOL = 1e-12
+RTOL = 1e-10
+
+
+def _check_error_recurrence(Q_test, R_test, s_test, t_test,
+                            rho_test, z_init, u_init, steps):
+    """Compare final ADMM errors and all recorded z errors with theory.
+
+    The state is ordered as [z - y_star, u - u_star]. Use the actual
+    completed iteration count when evaluating the matrix power.
+    """
+    n = len(z_init)
+    # Compute the fixed point independently of the ADMM solver.
+    y_star = np.linalg.solve(Q_test + R_test,
+                             Q_test @ s_test + R_test @ t_test)
+    u_star = R_test @ (y_star - t_test) / rho_test
+    w0 = np.concatenate((z_init - y_star, u_init - u_star))
+    M = full_operator(Q_test, R_test, rho_test)
+
+    # Run the iterative solver independently of the matrix recurrence.
+    x, z, u, primal, dual, errors, n_iter = admm_quadratic(
+        Q_test, R_test, s_test, t_test, rho_test,
+        z_init.copy(), u_init.copy(), max_iter=steps, tol=1e-20
+    )
+
+    # These short, nonstationary runs should exhaust their budgets.
+    assert n_iter == steps
+    assert len(primal) == len(dual) == len(errors) == n_iter
+
+    # Verify the complete final primal/dual error state.
+    w_actual = np.concatenate((z - y_star, u - u_star))
+    w_expected = np.linalg.matrix_power(M, n_iter) @ w0
+    np.testing.assert_allclose(w_actual, w_expected, atol=ATOL, rtol=RTOL)
+
+    # Predict the recorded solution errors after each completed iteration.
+    w = w0.copy()
+    predicted_errors = []
+    for _ in range(n_iter):
+        w = M @ w
+        predicted_errors.append(np.linalg.norm(w[:n]))
+    np.testing.assert_allclose(errors, predicted_errors, atol=ATOL, rtol=RTOL)
+
+
+def test_admm_single_step_recurrence():
+    """Verify w^1 = M w^0 with nonzero initial primal and dual errors."""
+    # A nonzero multiplier exercises the right-hand blocks of M.
+    _check_error_recurrence(Q, R, s, t, rho, z0,
+                            np.array([0.3, -0.7]), steps=1)
+
+
+@pytest.mark.parametrize("steps", [2, 5, 10, 20])
+def test_admm_multistep_recurrence(steps):
+    """Verify w^k = M^k w^0 for several iteration budgets."""
+    _check_error_recurrence(Q, R, s, t, rho, z0,
+                            np.array([0.3, -0.7]), steps=steps)
+
+
+@pytest.mark.parametrize("steps", [1, 5, 10])
+def test_admm_nonzero_target_recurrence(steps):
+    """Verify the shifted error recurrence for a nonzero fixed point."""
+    s_test = np.array([1.0, 2.0])
+    t_test = np.array([3.0, -1.0])
+    _check_error_recurrence(Q, R, s_test, t_test, rho, z0,
+                            np.array([0.3, -0.7]), steps=steps)
+
+
+@pytest.mark.parametrize("steps", [1, 5, 10, 20])
+def test_admm_noncommuting_recurrence(steps):
+    """Verify coupled error dynamics without assuming simultaneous diagonality."""
+    Q_test = np.array([[4.0, 1.0], [1.0, 9.0]])
+    R_test = np.array([[58.0, 42.0], [42.0, 58.0]])
+    # Ensure the test really exercises noncommuting SPD Hessians.
+    assert np.all(np.linalg.eigvalsh(Q_test) > 0)
+    assert np.all(np.linalg.eigvalsh(R_test) > 0)
+    assert not np.allclose(Q_test @ R_test, R_test @ Q_test)
+    _check_error_recurrence(Q_test, R_test, np.array([1.0, 2.0]),
+                            np.array([3.0, -1.0]), rho, z0,
+                            np.array([0.3, -0.7]), steps=steps)
+
+
+def test_admm_error_history_recurrence():
+    """Verify every recorded solution error for a three-dimensional SPD pair."""
+    # Use dense Hessians and nonzero targets and initial multipliers.
+    Q_test = np.array([[4., 1., 0.], [1., 5., 1.], [0., 1., 3.]])
+    R_test = np.array([[8., 0., 2.], [0., 2., 0.], [2., 0., 6.]])
+    _check_error_recurrence(Q_test, R_test, np.array([1., -2., 3.]),
+                            np.array([-1., 0.5, 2.]), 3.0,
+                            np.array([2., 1., -1.]),
+                            np.array([0.2, -0.4, 0.6]), steps=25)
