@@ -1,0 +1,179 @@
+{
+  "experiment": "01_pairing_optimized",
+  "source_seed": 2051,
+  "n_instances": 300,
+  "dimension": 4,
+  "permutations": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      0,
+      2,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3,
+      1
+    ],
+    [
+      0,
+      3,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      0,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      3,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      0
+    ]
+  ],
+  "penalty_multipliers": [
+    0.1,
+    0.5,
+    1.0,
+    2.0,
+    10.0
+  ],
+  "representative_ids": {
+    "small": 17,
+    "median": 232,
+    "large": 215
+  },
+  "input_sha256": {
+    "metadata.json": "49b6ca93aa685a026691dc077a3869e12aebb174d91ae06f31a621134df4bb90",
+    "instances.json": "71359e0c5eb6e814ee80d345e9ad4122d5fe12dec79c266b13e74deccbcb49f2",
+    "pairing_results.json": "f91958e09a538365cbde46127c3fe74850a6a80e63922b11ee78ef910fe4ef3e",
+    "summary.json": "35b08b6ebf052fe113871021a91bcbfe02bb031abbcfdc3e89dc9695210bd7e6"
+  },
+  "atol": 1e-12,
+  "rtol": 1e-10,
+  "tie_atol": 1e-12,
+  "error_reduction": 1e-06,
+  "grid_selection": "30 evenly spaced record indices; 4097 log-spaced penalties between extreme stationary points",
+  "python_version": "3.12.8",
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1",
+  "matplotlib_version": "3.11.2"
+}
